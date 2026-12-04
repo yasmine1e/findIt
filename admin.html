@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Administration — FindIt</title><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="admin">
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo.svg" alt="FindIt" />
+        <div class="brand-text"><span class="brand-name">Find<em>It</em></span><span class="brand-sub">Tunisie</span></div>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="publish.html">Publier</a></li>
+        <li><a href="messages.html" id="nav-messages-link" class="hidden">Messages</a></li>
+        <li><a href="profile.html" id="nav-profile-link" class="hidden">Mon Profil</a></li>
+        <li><a href="admin.html" id="nav-admin-link" class="hidden">Administration</a></li>
+      </ul>
+      <div class="nav-actions" id="nav-auth-actions"></div>
+    </div>
+  </header>
+  <main class="page-section container">
+    <div id="admin-denied" class="empty-state hidden"><h2>Accès refusé</h2><p>Réservé aux administrateurs.</p></div>
+    <div id="admin-dashboard" class="hidden">
+      <h1 style="margin-bottom:1.2rem;">Administration FindIt</h1>
+      <div class="admin-stats">
+        <div class="admin-stat-card"><span>Utilisateurs</span><strong id="admin-stat-users">0</strong></div>
+        <div class="admin-stat-card"><span>Annonces</span><strong id="admin-stat-announcements">0</strong></div>
+        <div class="admin-stat-card"><span>Signalements en attente</span><strong id="admin-stat-reports">0</strong></div>
+      </div>
+      <div class="panel">
+        <div class="tabs"><button class="tab-btn active" id="admin-tab-reports">Signalements</button><button class="tab-btn" id="admin-tab-announcements">Annonces</button><button class="tab-btn" id="admin-tab-users">Utilisateurs</button></div>
+        <div id="admin-tab-content"></div>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="js/announcements.js"></script>
+</body></html>

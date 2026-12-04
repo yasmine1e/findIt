@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>FindIt Tunisie</title><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="home">
+  <div id="demo-banner" class="demo-banner hidden">Mode Aperçu : collez vos clés Firebase dans <strong>js/firebase.js</strong> pour activer les comptes, la publication et la messagerie.</div>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo.svg" alt="FindIt" />
+        <div class="brand-text"><span class="brand-name">Find<em>It</em></span><span class="brand-sub">Tunisie</span></div>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="publish.html">Publier</a></li>
+        <li><a href="messages.html" id="nav-messages-link" class="hidden">Messages</a></li>
+        <li><a href="profile.html" id="nav-profile-link" class="hidden">Mon Profil</a></li>
+        <li><a href="admin.html" id="nav-admin-link" class="hidden">Administration</a></li>
+      </ul>
+      <div class="nav-actions" id="nav-auth-actions"></div>
+    </div>
+  </header>
+  <main>
+    <section class="hero"><div class="container hero-inner">
+      <span class="hero-badge">🇹🇳 Plateforme nationale • 24 Gouvernorats</span>
+      <h1>Retrouvez vos objets perdus partout en Tunisie</h1>
+      <p>La plateforme tunisienne dédiée aux objets perdus et trouvés, simple, rapide et sécurisée.</p>
+      <div class="hero-cta">
+        <a href="publish.html?type=perdu" class="btn btn-danger">J'ai perdu un objet</a>
+        <a href="publish.html?type=trouve" class="btn btn-success">J'ai trouvé un objet</a>
+      </div>
+    </div></section>
+    <section class="container">
+      <div class="filters-card"><form class="filters-grid" onsubmit="return false;">
+        <div class="form-group"><label for="search-input">Rechercher</label><input type="search" id="search-input" placeholder="Ex : iPhone, clés, sac..."></div>
+        <div class="form-group"><label for="filter-type">Type</label><select id="filter-type"><option value="">Tous</option><option value="perdu">Perdu</option><option value="trouve">Trouvé</option></select></div>
+        <div class="form-group"><label for="filter-category">Catégorie</label><select id="filter-category"></select></div>
+        <div class="form-group"><label for="filter-governorate">Gouvernorat</label><select id="filter-governorate"></select></div>
+        <div class="form-group"><label for="filter-city">Ville</label><input type="text" id="filter-city" placeholder="Marsa, Sfax..."></div>
+        <button type="button" id="reset-filters-btn" class="btn btn-secondary">Réinitialiser</button>
+      </form></div>
+      <div class="section-header"><h2>Annonces actives</h2><span id="results-count" style="color:var(--text-muted);font-weight:600;font-size:0.9rem;"></span></div>
+      <div id="announcements-grid" class="cards-grid"></div>
+      <div id="empty-state" class="empty-state hidden"><h3>Aucune annonce correspondante</h3></div>
+    </section>
+  </main>
+  <footer class="footer">FindIt Tunisie — Objets Perdus &amp; Trouvés • Expiration à 30 jours • Coordonnées privées protégées</footer>
+  <script type="module" src="js/announcements.js"></script>
+</body></html>

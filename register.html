@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Inscription — FindIt</title><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="register">
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo.svg" alt="FindIt" />
+        <div class="brand-text"><span class="brand-name">Find<em>It</em></span><span class="brand-sub">Tunisie</span></div>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="publish.html">Publier</a></li>
+        <li><a href="messages.html" id="nav-messages-link" class="hidden">Messages</a></li>
+        <li><a href="profile.html" id="nav-profile-link" class="hidden">Mon Profil</a></li>
+        <li><a href="admin.html" id="nav-admin-link" class="hidden">Administration</a></li>
+      </ul>
+      <div class="nav-actions" id="nav-auth-actions"></div>
+    </div>
+  </header>
+  <main class="page-section container"><div class="auth-box">
+    <h1 style="margin-bottom:0.35rem;">Créer un compte</h1>
+    <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:1.3rem;">Rejoignez FindIt pour publier et contacter en toute confidentialité</p>
+    <div id="auth-error" class="alert alert-error hidden"></div>
+    <form id="register-form">
+      <div class="form-group"><label for="reg-name">Nom complet</label><input type="text" id="reg-name" required placeholder="Ex : Ahmed Ben Ali"></div>
+      <div class="form-group"><label for="reg-email">Adresse email (privée)</label><input type="email" id="reg-email" required placeholder="exemple@email.com"></div>
+      <div class="form-group"><label for="reg-governorate">Gouvernorat</label><select id="reg-governorate" required></select></div>
+      <div class="form-group"><label for="reg-password">Mot de passe (min. 6 caractères)</label><input type="password" id="reg-password" required minlength="6" placeholder="••••••••"></div>
+      <div class="form-group"><label for="reg-confirm">Confirmer le mot de passe</label><input type="password" id="reg-confirm" required minlength="6" placeholder="••••••••"></div>
+      <button type="submit" class="btn btn-primary btn-block">Créer mon compte</button>
+    </form>
+    <p class="auth-footer">Déjà inscrit ? <a href="login.html" class="auth-link">Se connecter</a></p>
+  </div></main>
+  <script type="module" src="js/auth.js"></script>
+</body></html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Mon Profil — FindIt</title><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="profile">
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo.svg" alt="FindIt" />
+        <div class="brand-text"><span class="brand-name">Find<em>It</em></span><span class="brand-sub">Tunisie</span></div>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="publish.html">Publier</a></li>
+        <li><a href="messages.html" id="nav-messages-link" class="hidden">Messages</a></li>
+        <li><a href="profile.html" id="nav-profile-link" class="hidden">Mon Profil</a></li>
+        <li><a href="admin.html" id="nav-admin-link" class="hidden">Administration</a></li>
+      </ul>
+      <div class="nav-actions" id="nav-auth-actions"></div>
+    </div>
+  </header>
+  <main class="page-section container"><div class="profile-grid">
+    <div class="profile-card">
+      <div class="profile-cover"></div>
+      <div class="profile-avatar-lg"><img id="profile-avatar-img" src="assets/images/avatar-man.svg" alt="Profil"></div>
+      <div style="padding:0 1.3rem 1.4rem;">
+        <div style="text-align:center;margin-bottom:1rem;">
+          <h2 id="profile-name-display">Profil</h2>
+          <p id="profile-email-display" style="color:var(--text-muted);font-size:0.85rem;margin-bottom:0.5rem;"></p>
+          <span id="profile-role-badge" class="badge badge-recovered">Membre</span>
+        </div>
+        <div class="form-group"><label for="avatar-upload-input">Changer la photo de profil</label><input type="file" id="avatar-upload-input" accept="image/*"></div>
+        <form id="profile-form">
+          <div class="form-group"><label for="prof-name">Nom complet</label><input type="text" id="prof-name" required></div>
+          <div class="form-group"><label for="prof-governorate">Gouvernorat</label><select id="prof-governorate" required></select></div>
+          <button type="submit" class="btn btn-primary btn-block">Mettre à jour</button>
+        </form>
+      </div>
+    </div>
+    <div class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;"><h2>Mes annonces</h2><a href="publish.html" class="btn btn-primary btn-sm">+ Publier</a></div>
+      <div class="tabs"><button class="tab-btn active" id="tab-active-btn">Actives</button><button class="tab-btn" id="tab-archive-btn">Récupérées / Expirées</button></div>
+      <div id="my-announcements-list"></div>
+    </div>
+  </div></main>
+  <script type="module" src="js/announcements.js"></script>
+</body></html>

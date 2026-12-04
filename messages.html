@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Messages — FindIt</title><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="messages">
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo.svg" alt="FindIt" />
+        <div class="brand-text"><span class="brand-name">Find<em>It</em></span><span class="brand-sub">Tunisie</span></div>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="publish.html">Publier</a></li>
+        <li><a href="messages.html" id="nav-messages-link" class="hidden">Messages</a></li>
+        <li><a href="profile.html" id="nav-profile-link" class="hidden">Mon Profil</a></li>
+        <li><a href="admin.html" id="nav-admin-link" class="hidden">Administration</a></li>
+      </ul>
+      <div class="nav-actions" id="nav-auth-actions"></div>
+    </div>
+  </header>
+  <main class="page-section container">
+    <h1 style="margin-bottom:1rem;">Messagerie privée</h1>
+    <div class="messages-layout">
+      <div class="conversations-panel">
+        <div class="tabs" style="padding:0.7rem;margin:0;"><button class="tab-btn active" data-msg-filter="all">Tous</button><button class="tab-btn" data-msg-filter="received">Reçus</button><button class="tab-btn" data-msg-filter="sent">Envoyés</button></div>
+        <div id="conversations-list" style="overflow-y:auto;flex:1;"></div>
+      </div>
+      <div class="chat-panel">
+        <div id="chat-empty" class="empty-state" style="margin:auto;border:none;">Sélectionnez une conversation.</div>
+        <div id="chat-active" class="hidden" style="display:flex;flex-direction:column;height:100%;">
+          <div class="chat-header"><strong id="chat-header-title"></strong><div style="font-size:0.82rem;">Objet : <a id="chat-header-ann" href="#" style="color:var(--primary);font-weight:600;"></a></div></div>
+          <div id="chat-messages" class="chat-messages"></div>
+          <form id="chat-form" class="chat-input-bar"><input type="text" id="chat-input" required placeholder="Votre message..."><button class="btn btn-primary">Envoyer</button></form>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="js/messages.js"></script>
+</body></html>

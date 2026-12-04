@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Détails — FindIt</title><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="details">
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo.svg" alt="FindIt" />
+        <div class="brand-text"><span class="brand-name">Find<em>It</em></span><span class="brand-sub">Tunisie</span></div>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="publish.html">Publier</a></li>
+        <li><a href="messages.html" id="nav-messages-link" class="hidden">Messages</a></li>
+        <li><a href="profile.html" id="nav-profile-link" class="hidden">Mon Profil</a></li>
+        <li><a href="admin.html" id="nav-admin-link" class="hidden">Administration</a></li>
+      </ul>
+      <div class="nav-actions" id="nav-auth-actions"></div>
+    </div>
+  </header>
+  <main class="page-section container">
+    <a href="index.html" class="btn btn-secondary btn-sm" style="margin-bottom:1.2rem;">← Retour</a>
+    <div id="details-loading" class="empty-state">Chargement...</div>
+    <div id="details-not-found" class="empty-state hidden"><h2>Annonce introuvable</h2></div>
+    <div id="details-content" class="details-layout hidden">
+      <div class="details-card">
+        <img id="detail-image" class="details-img" src="assets/images/placeholder.svg" alt="Objet">
+        <div style="display:flex;gap:0.5rem;margin-bottom:0.7rem;"><span id="detail-type-badge" class="badge"></span><span id="detail-status-badge" class="badge"></span></div>
+        <h1 id="detail-title" style="margin-bottom:0.7rem;"></h1>
+        <p id="detail-description" style="color:var(--text-muted);white-space:pre-line;"></p>
+      </div>
+      <div class="details-card">
+        <h3>Informations clés</h3>
+        <div class="info-list">
+          <div class="info-item"><span>Catégorie</span><strong id="detail-category"></strong></div>
+          <div class="info-item"><span>Gouvernorat</span><strong id="detail-governorate"></strong></div>
+          <div class="info-item"><span>Ville</span><strong id="detail-city"></strong></div>
+          <div class="info-item"><span>Lieu</span><strong id="detail-location"></strong></div>
+          <div class="info-item"><span>Date</span><strong id="detail-date"></strong></div>
+          <div class="info-item"><span>Publié le</span><strong id="detail-published-at"></strong></div>
+          <div class="info-item"><span>Publié par</span><strong id="detail-author"></strong></div>
+        </div>
+        <div id="owner-actions" class="hidden" style="display:grid;gap:0.55rem;">
+          <a id="edit-ann-btn" href="#" class="btn btn-secondary btn-block">Modifier</a>
+          <button id="mark-recovered-btn" class="btn btn-success btn-block">Marquer comme récupéré</button>
+          <button id="delete-ann-btn" class="btn btn-danger btn-block">Supprimer</button>
+        </div>
+        <div id="contact-actions" class="hidden">
+          <div class="privacy-note">Coordonnées protégées : échangez uniquement via la messagerie interne.</div>
+          <button id="contact-owner-btn" class="btn btn-primary btn-block">Contacter via messagerie privée</button>
+          <div id="quick-message-box" class="hidden" style="margin-top:0.9rem;">
+            <form id="quick-message-form"><textarea id="quick-message-text" required placeholder="Votre message..."></textarea><button class="btn btn-primary btn-block" style="margin-top:0.5rem;">Envoyer</button></form>
+          </div>
+          <button id="report-btn" class="btn btn-secondary btn-sm btn-block" style="margin-top:0.8rem;">Signaler l'annonce</button>
+          <button id="admin-delete-detail-btn" class="btn btn-danger btn-sm btn-block hidden" style="margin-top:0.5rem;">[Admin] Supprimer</button>
+        </div>
+      </div>
+    </div>
+  </main>
+  <div id="report-modal" class="modal-overlay hidden"><div class="modal-box">
+    <h3 style="margin-bottom:0.7rem;">Signaler l'annonce</h3>
+    <form id="report-form">
+      <div class="form-group"><label>Motif</label><select id="report-reason"><option value="Contenu inapproprié">Contenu inapproprié</option><option value="Arnaque">Arnaque</option><option value="Coordonnées exposées">Coordonnées exposées</option></select></div>
+      <div class="form-group"><label>Détails</label><textarea id="report-details"></textarea></div>
+      <div class="modal-actions"><button type="button" id="report-cancel" class="btn btn-secondary">Annuler</button><button class="btn btn-danger">Envoyer</button></div>
+    </form>
+  </div></div>
+  <script type="module" src="js/announcements.js"></script><script type="module" src="js/messages.js"></script>
+</body></html>

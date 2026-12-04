@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none">
+  <rect width="400" height="260" fill="#F1F5F9"/>
+  <rect x="155" y="75" width="90" height="75" rx="10" stroke="#94A3B8" stroke-width="4"/>
+  <circle cx="182" cy="100" r="8" fill="#94A3B8"/>
+  <path d="M162 140L188 116L208 134L222 122L238 140" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="200" y="182" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Photo de l'objet</text>
+</svg>

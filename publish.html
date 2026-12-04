@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Publier — FindIt</title><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="publish">
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo.svg" alt="FindIt" />
+        <div class="brand-text"><span class="brand-name">Find<em>It</em></span><span class="brand-sub">Tunisie</span></div>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="publish.html">Publier</a></li>
+        <li><a href="messages.html" id="nav-messages-link" class="hidden">Messages</a></li>
+        <li><a href="profile.html" id="nav-profile-link" class="hidden">Mon Profil</a></li>
+        <li><a href="admin.html" id="nav-admin-link" class="hidden">Administration</a></li>
+      </ul>
+      <div class="nav-actions" id="nav-auth-actions"></div>
+    </div>
+  </header>
+  <main class="page-section container"><div class="form-box">
+    <h1 id="publish-title-heading" style="margin-bottom:0.4rem;">Publier une annonce</h1>
+    <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:1.4rem;">Valable 30 jours. Vos coordonnées personnelles ne sont jamais publiques.</p>
+    <form id="publish-form">
+      <div class="form-group"><label>Type d'annonce</label><div class="radio-cards">
+        <label class="radio-card"><input type="radio" name="type" value="perdu" checked><div class="radio-card-box type-lost">J'ai perdu cet objet</div></label>
+        <label class="radio-card"><input type="radio" name="type" value="trouve"><div class="radio-card-box type-found">J'ai trouvé cet objet</div></label>
+      </div></div>
+      <div class="form-row-2">
+        <div class="form-group"><label for="ann-title">Nom de l'objet</label><input type="text" id="ann-title" required></div>
+        <div class="form-group"><label for="ann-category">Catégorie</label><select id="ann-category" required></select></div>
+      </div>
+      <div class="form-group"><label for="ann-description">Description</label><textarea id="ann-description" required></textarea></div>
+      <div class="form-row-2">
+        <div class="form-group"><label for="ann-governorate">Gouvernorat</label><select id="ann-governorate" required></select></div>
+        <div class="form-group"><label for="ann-city">Ville</label><input type="text" id="ann-city" required></div>
+      </div>
+      <div class="form-row-2">
+        <div class="form-group"><label for="ann-location">Lieu précis</label><input type="text" id="ann-location" required></div>
+        <div class="form-group"><label for="ann-date">Date</label><input type="date" id="ann-date" required></div>
+      </div>
+      <div class="form-group"><label for="ann-image">Photo de l'objet (optionnel)</label><input type="file" id="ann-image" accept="image/*">
+        <div id="image-preview-wrapper" class="hidden" style="margin-top:0.6rem;"><img id="image-preview" src="" style="max-height:180px;border-radius:8px;"><button type="button" id="remove-image-btn" class="btn btn-danger btn-sm" style="margin-top:0.4rem;">Retirer</button></div>
+      </div>
+      <button type="submit" id="publish-submit" class="btn btn-primary btn-block">Publier l'annonce</button>
+    </form>
+  </div></main>
+  <script type="module" src="js/announcements.js"></script>
+</body></html>
